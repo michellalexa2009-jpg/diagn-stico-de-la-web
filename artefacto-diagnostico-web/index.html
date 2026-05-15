@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Validador de Producción Rural</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="page-shell">
+    <section class="hero">
+      <p class="eyebrow">Semana 9 · Mini-solución de diagnóstico web</p>
+      <h1>Validador de Producción Rural</h1>
+      <p class="lead">
+        Registra la producción del día y revisa en segundos si los datos están completos,
+        si la cantidad tiene un formato correcto y si existe algún valor que merezca atención.
+      </p>
+    </section>
+
+    <section class="app-card">
+      <div class="card-heading">
+        <div>
+          <h2>Formulario de registro</h2>
+          <p>Completa los campos y presiona el botón para obtener el diagnóstico.</p>
+        </div>
+        <span class="badge">HTML · CSS · JavaScript</span>
+      </div>
+
+      <form id="registroForm" class="form-grid" novalidate>
+        <label class="field">
+          <span>Producto</span>
+          <input id="producto" name="producto" type="text" placeholder="Ej. maíz, café, leche">
+        </label>
+
+        <label class="field">
+          <span>Cantidad</span>
+          <input id="cantidad" name="cantidad" type="text" inputmode="decimal" placeholder="Ej. 120">
+        </label>
+
+        <label class="field">
+          <span>Unidad de medida</span>
+          <input id="unidad" name="unidad" type="text" placeholder="Ej. kilos, litros, unidades">
+        </label>
+
+        <label class="field">
+          <span>Día de registro</span>
+          <input id="dia" name="dia" type="date">
+        </label>
+
+        <label class="field field-full">
+          <span>Responsable</span>
+          <input id="responsable" name="responsable" type="text" placeholder="Nombre de quien realiza el registro">
+        </label>
+
+        <div class="actions field-full">
+          <button type="submit" id="validarBtn">Validar registro</button>
+          <button type="reset" class="ghost-button" id="limpiarBtn">Limpiar formulario</button>
+        </div>
+      </form>
+
+      <section class="diagnostic-panel" aria-live="polite" aria-atomic="true">
+        <div class="diagnostic-header">
+          <h3>Resultado del diagnóstico</h3>
+          <p>El sistema mostrará errores, advertencias o un resumen exitoso del registro.</p>
+        </div>
+        <div id="resultado" class="message advertencia">
+          Completa el formulario para validar la información antes de guardarla o reportarla.
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
