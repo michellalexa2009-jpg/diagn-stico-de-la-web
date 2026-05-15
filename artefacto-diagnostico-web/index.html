@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Validador de Producción Rural</title>
+  <title>Validador de Produccion Rural</title>
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
   <main class="page-shell">
     <section class="hero">
-      <p class="eyebrow">Semana 9 · Mini-solución de diagnóstico web</p>
-      <h1>Validador de Producción Rural</h1>
+      <p class="eyebrow">Semana 9 · Mini-solucion de diagnostico web</p>
+      <h1>Validador de Produccion Rural</h1>
       <p class="lead">
-        Registra la producción del día y revisa en segundos si los datos están completos,
-        si la cantidad tiene un formato correcto y si existe algún valor que merezca atención.
+        Registra la produccion del dia y revisa en segundos si los datos estan completos,
+        si la cantidad tiene un formato correcto y si existe algun valor que merezca atencion.
       </p>
     </section>
 
@@ -21,7 +21,7 @@
       <div class="card-heading">
         <div>
           <h2>Formulario de registro</h2>
-          <p>Completa los campos y presiona el botón para obtener el diagnóstico.</p>
+          <p>Completa los campos y presiona el boton para obtener el diagnostico.</p>
         </div>
         <span class="badge">HTML · CSS · JavaScript</span>
       </div>
@@ -29,7 +29,7 @@
       <form id="registroForm" class="form-grid" novalidate>
         <label class="field">
           <span>Producto</span>
-          <input id="producto" name="producto" type="text" placeholder="Ej. maíz, café, leche">
+          <input id="producto" name="producto" type="text" placeholder="Ej. maiz, cafe, leche">
         </label>
 
         <label class="field">
@@ -43,7 +43,7 @@
         </label>
 
         <label class="field">
-          <span>Día de registro</span>
+          <span>Dia de registro</span>
           <input id="dia" name="dia" type="date">
         </label>
 
@@ -60,11 +60,21 @@
 
       <section class="diagnostic-panel" aria-live="polite" aria-atomic="true">
         <div class="diagnostic-header">
-          <h3>Resultado del diagnóstico</h3>
-          <p>El sistema mostrará errores, advertencias o un resumen exitoso del registro.</p>
+          <h3>Resultado del diagnostico</h3>
+          <p>El sistema mostrara errores, advertencias o un resumen exitoso del registro.</p>
         </div>
         <div id="resultado" class="message advertencia">
-          Completa el formulario para validar la información antes de guardarla o reportarla.
+          Completa el formulario para validar la informacion antes de guardarla o reportarla.
+        </div>
+      </section>
+
+      <section class="history-panel" aria-live="polite" aria-atomic="true">
+        <div class="history-header">
+          <h3>Ultimo registro validado</h3>
+          <p>Esta mejora conserva el ultimo registro aceptado aunque recargues la pagina.</p>
+        </div>
+        <div id="historial" class="message neutral">
+          Aun no se ha guardado ningun registro validado en este navegador.
         </div>
       </section>
     </section>

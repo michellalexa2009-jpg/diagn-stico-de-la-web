@@ -48,7 +48,8 @@ body {
 
 .hero h1,
 .card-heading h2,
-.diagnostic-header h3 {
+.diagnostic-header h3,
+.history-header h3 {
   margin: 0;
   font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif;
 }
@@ -77,6 +78,7 @@ body {
 
 .card-heading,
 .diagnostic-header,
+.history-header,
 .actions {
   display: flex;
   gap: 16px;
@@ -85,7 +87,8 @@ body {
 }
 
 .card-heading p,
-.diagnostic-header p {
+.diagnostic-header p,
+.history-header p {
   margin: 8px 0 0;
   color: var(--muted);
 }
@@ -165,12 +168,22 @@ button:hover {
   border: 1px solid rgba(140, 90, 43, 0.18);
 }
 
-.diagnostic-panel {
+.diagnostic-panel,
+.history-panel {
   margin-top: 26px;
   padding: 22px;
   border-radius: 22px;
+}
+
+.diagnostic-panel {
   background: rgba(255, 255, 255, 0.52);
   border: 1px solid rgba(140, 90, 43, 0.12);
+}
+
+.history-panel {
+  margin-top: 18px;
+  background: rgba(247, 244, 237, 0.9);
+  border: 1px dashed rgba(140, 90, 43, 0.24);
 }
 
 .message {
@@ -202,6 +215,11 @@ button:hover {
   background: #eefaf1;
 }
 
+.neutral {
+  color: #35566b;
+  background: #eef7fc;
+}
+
 @media (max-width: 720px) {
   .page-shell {
     width: min(100% - 20px, 960px);
@@ -223,6 +241,7 @@ button:hover {
 
   .card-heading,
   .diagnostic-header,
+  .history-header,
   .actions {
     flex-direction: column;
     align-items: stretch;
